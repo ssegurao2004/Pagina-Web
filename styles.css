@@ -1,0 +1,44 @@
+
+/* FILE: styles.css */
+.profile-pic{width:140px;height:140px;object-fit:cover;border-radius:8px;border:1px solid var(--border);margin-bottom:12px;}
+/* Estilos externos: archivo separado llamado styles.css */
+
+
+:root{
+--max-width: 800px;
+--gap: 16px;
+--muted: #555;
+--border: #e0e0e0;
+}
+
+
+*{box-sizing:border-box}
+body{
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+margin:0;
+padding:20px;
+background:#fafafa;
+color:#222;
+}
+.container{
+max-width:var(--max-width);
+margin:0 auto;
+background:#fff;
+padding:20px;
+border:1px solid var(--border);
+border-radius:8px;
+}
+.header{
+text-align:left;
+margin-bottom:var(--gap);
+}
+.name{
+margin:0 0 6px 0;
+font-size:1.6rem;
+letter-spacing:0.5px;
+}
+.birth, .contact{
+margin:0;
+color:var(--muted);
+font-size:0.95rem;
+}
